@@ -12,7 +12,7 @@ node bin/switchboard.js hub --open
 
 ## Contribute
 
-A good first contribution is to try the installer on a fresh Mac. If you find a confusing instruction or an install failure, open an issue with the step you reached or send a pull request with a fix. Include your macOS version and chip type. Keep tokens, account details, dashboard access links and personal paths out of reports.
+A good first contribution is to [try the installer on a fresh Mac](https://github.com/opethlike/switchboard-community/issues/1). If you find a confusing instruction or an install failure, comment on that issue with the step you reached or send a pull request with a fix. Include your macOS version and chip type. Keep tokens, account details, dashboard access links and personal paths out of reports.
 
 To change the code, fork this repository, make a branch, and run `npm test` before opening your pull request. The suite runs offline, uses scripted providers and needs no paid account. Switchboard uses the MIT license. The bundled Barlow fonts have their own [SIL Open Font License](web/fonts/OFL.txt).
 
